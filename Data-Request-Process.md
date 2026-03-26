@@ -13,3 +13,4 @@ This is the process for making ad hoc data data requests from the data and insig
 3. The data and insights team will aim to respond within one working day advising on the following
 * If the team can and/will fulfil the request and if so when
 * If another team is better placed to fulfil the request
+* If more information is required
