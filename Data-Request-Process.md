@@ -10,4 +10,3 @@ This is the process for making ad hoc data data requests from the data and insig
 
 2. Submit the request to the following channel https://teams.microsoft.com/l/channel/19%3ApVdVK81IeYgEFVjQFSoRdVqG8Q0BS3sZsTxE-6Ti0_81%40thread.tacv2/CPD%20data%20requests?groupId=5e035efe-5b2b-491b-9e3e-d832445e4ad1&tenantId=fad277c9-c60a-4da1-b5f3-b3b8b34a82f9&ngc=true&allowXTenantAccess=true
 
-
