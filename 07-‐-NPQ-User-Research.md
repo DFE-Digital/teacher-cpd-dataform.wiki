@@ -1,4 +1,4 @@
-Discovery activity is taking place during Apr-Jun/26 with the NPQ operational teams in order to provide clear direction for both the iteration of dashboards and improvements/uptakes in the use of analytics
+Discovery activity is taking place during Apr-May/26 with the NPQ operational teams in order to provide clear direction for both the iteration of dashboards and improvements/uptakes in the use of analytics
 
 **Scope**
 
