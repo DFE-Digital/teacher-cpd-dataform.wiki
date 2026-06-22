@@ -23,7 +23,7 @@ _Retrospective_ - 1 hour session once every four weeks to reflect on how the las
 
 Strategic objectives will define multi-year direction for the team; these will used to a derive  dynamic product roadmap from which quarterly OKRs will be created. From this framework the backlog will be regularly refined and sprints planned with precise work items. This approach enables user centred product strategy whilst assuring delivery confidence and helping to avoid context shifting.
 
-**Product Lifecycle Management**
+**Product Principles**
 
 The principles of design thinking will be used in  the following approach to product lifecycle management 
 
