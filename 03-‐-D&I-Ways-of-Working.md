@@ -35,7 +35,7 @@ The principles of design thinking will be used in  the following approach to pro
 * Gather user feedback, analyse data and iterate
 * Retire when measurable use case is no longer present
 
-Product Process
+**Product Process**
 
 * Perform UCD activity if appropriate to service maturity (user needs mapping, usability testing, feedback/pain points, user journey and story mapping) 
 * Identify and record core users and key stakeholders
