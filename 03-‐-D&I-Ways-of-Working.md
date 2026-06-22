@@ -35,6 +35,19 @@ The principles of design thinking will be used in  the following approach to pro
 * Gather user feedback, analyse data and iterate
 * Retire when measurable use case is no longer present
 
+Product Process
+
+* Perform UCD activity if appropriate to service maturity (user needs mapping, usability testing, feedback/pain points, user journey and story mapping) 
+* Identify and record core users and key stakeholders
+* Generate initial set of requirements in the D&I backlog and share will users and stakeholders
+* Assess feasibility, sizing, risk and dependency with the D&I team
+* Assess value, prioritise and propose scope for initial iteration/MVP and roadmap for future iterations with the users
+* Refine the requirements for the first iteration with business rule and acceptance criteria and distribute to users
+* Agree timelines and quality assurance approach 
+* Build and test
+* Communicate with users and deploy
+
+
 
 
 
