@@ -1,6 +1,6 @@
 **Purpose**
 
-The CPD data and insights team maintain a reporting function to support RECT, NPQ and TTE product and operational teams  
+The CPD data and insights team maintain a reporting function to support RECT, NPQ and NPD product and operational teams  
 
 **Strategy**
 
