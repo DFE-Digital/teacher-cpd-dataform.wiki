@@ -6,11 +6,11 @@ The CPD data and insights team maintain a reporting function to support RECT, NP
 
 Purpose and high level objectives
 
-	• We will support the development of  enhanced data literacy and mature, consistent use of data across CPD
-	• We will provide the data to support progress towards self-sustaining digital products
-	• We will provide the data to measure the impact of programme and policy 
-	• We will provide the data to support automation or improved efficiency in operational workflows
-
+* We will support the development of enhanced data literacy and mature, consistent use of data across CPD
+* We will provide the data to support progress towards self-sustaining digital products
+* We will provide the data to measure the impact of programme and policy
+* We will provide the data to support automation or improved efficiency in operational workflows
+	
 How we do it
 
 **Product Roadmap**
