@@ -16,3 +16,8 @@ The below stakeholders are intended to be representative of required contacts fo
 * Emily Prudence (product manager)
 * Kanyinsola Fagbemi (delivery manager)
 * Gurmukh Bhurjee (business analyst)
+
+* Philip Grant (contract management)
+* Mohammed Hussein (contract management)
+* Indira Sharma (contract management)
+* Alyson Lethbridge (contract management)
