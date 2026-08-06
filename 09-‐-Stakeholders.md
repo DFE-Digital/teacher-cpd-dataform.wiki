@@ -7,3 +7,7 @@
 * Korin Wilshaw
 
 * Evie Evans
+
+* Scott Davis
+
+* Komal Nazir
