@@ -9,7 +9,7 @@
 
 **NPD **
 
-Elyanne Hatton (service owner)
-Emily Prudence (product manager)
-Kanyinsola Fagbemi (delivery manager)
-Gurmukh Bhurjee (business analyst)
+* Elyanne Hatton (service owner)
+* Emily Prudence (product manager)
+* Kanyinsola Fagbemi (delivery manager)
+* Gurmukh Bhurjee (business analyst)
