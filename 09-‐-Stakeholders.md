@@ -1,3 +1,6 @@
+The below stakeholders are intended to be representative of required contacts for the D&I team around use, feedback and requirements gathering for dashboards and analytics, not a comprehensive list of every person in each team
+
+
 **RIAB (Register Inductions Appropriate Bodies)**
 
 * Matt Doyle (Business Analyst)
