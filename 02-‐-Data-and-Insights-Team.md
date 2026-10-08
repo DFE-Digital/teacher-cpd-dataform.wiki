@@ -8,7 +8,7 @@ Purpose and high level objectives
 
 * We will support the development of enhanced data literacy and mature, consistent use of data across CPD
 * We will provide the data to support progress towards self-sustaining digital products
-* We will provide the data to measure the impact of programme and policy
+* We will provide the data to measure the impact of the CPD programme and policy
 * We will provide the data to support automation or improved efficiency in operational workflows
 	
 How we do it
